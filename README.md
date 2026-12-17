@@ -18,4 +18,4 @@ A collaborative space for managing and submitting assignments, practical exercis
 - Encourage collaboration and teamwork.
 
 ---
-*Group 4 | Semester 4 | 2026–2027*
+*Group 4 | Semester 4 
