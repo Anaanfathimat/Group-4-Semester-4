@@ -1,6 +1,3 @@
-# Group-4-Semester-4
-A collaborative space for managing and submitting assignments, practical exercises, and academic activities for Semester 4.
-
 # Group 4 – Semester 4
 
 ### About
